@@ -1,0 +1,478 @@
+Apple:
+- apple
+- clementine
+- pluot
+- mandarin
+- kumquat
+- minneola tangelo
+Citrus:
+- orange
+- lemon
+- grapefruit
+- lime
+Berry:
+- berry
+- strawberry
+- raspberry
+- blueberry
+- gooseberries
+Stone Fruit:
+- peach
+- plum
+- apricot
+- cherry
+Tropical:
+- mango
+- passion fruit
+- dragon fruit
+- pithaya
+- cherimoya
+- melon
+- kiwi
+- banana
+- pear
+- pomegranate
+Tomato:
+- tomato
+Potato:
+- potato
+- sweet potato
+Leafy:
+- lettuce
+- kale
+- arugula
+- spinach
+- romaine
+- supergreens
+- frisee
+- bok choy
+- baby bok choy
+Root:
+- carrot
+- beet
+- radish
+- parsnip
+- onion
+- garlic
+Herbs:
+- parsley
+- cilantro
+- thyme
+- basil
+- dill
+Cucumber/Salad:
+- cucumber
+- celery
+Mushroom/Fungi:
+- mushroom
+Pepper Family:
+- pepper
+Squash Family:
+- squash
+- zucchini
+- pumpkin
+Eggplant Family:
+- eggplant
+- avocado
+Corn:
+- corn
+- bi-color corn
+Peas/Beans:
+- snap peas
+Brassicas:
+- cauliflower
+- brussels sprouts
+- cabbage
+- fennel
+- leek
+Mixed/Other:
+- stir fry vegetable
+- root vegetable
+Beef:
+- beef
+- ribeye
+- top round
+- shank
+- eye of round
+- short ribs
+- brisket
+- ground beef
+- roast
+- bison
+Pork:
+- pork
+- bacon
+- pork belly
+- pork tenderloin
+- sausage
+- prosciutto
+- chorizo
+- pepperoni
+- bratwurst
+- ham
+- salami
+- sopressata
+- toscano
+- genoa
+- napoli
+- porchetta
+- jamon serrano
+Lamb:
+- lamb
+- rack of lamb
+- lamb rib
+- boneless leg of lamb
+- bone in lamb loin chops
+- lamb stew meat
+- lamb chopper
+Poultry:
+- chicken
+- turkey
+- duck
+- cornish game hen
+- whole chicken
+- chicken breast
+- chicken thigh
+- chicken drumstick
+Seafood:
+- salmon
+- shrimp
+- sardine
+- trout
+- scallops
+- tilapia
+- lobster
+- cod
+- halibut
+- mackerel
+- caviar
+- mussel
+- branzini
+- oysters
+- clams
+- crab
+- tuna
+- pompano
+- striped bass
+- scup
+- squid
+- surimi
+Cream:
+- cream
+- half & half
+Kefir:
+- kefir
+- kefir drink
+Yogurt:
+- yogurt
+- probiotic
+Milk:
+- milk
+- chocolate milk
+- cocoa
+- almond milk
+- soy milk
+- coconut milk
+- egg nog
+Cheese:
+- cheese
+- goat cheese
+- mozzarella
+- ricotta
+- chevre
+- neufchatel
+- feta
+- gouda
+- brie
+- mascarpone
+- pecorino
+- caciotta
+- camembert
+- burrata
+- raclette
+- halloumi
+- muenster
+- drunken goat
+- quadrello di bufala
+- parmigiano
+- smokin goat
+- paski sir
+- capricho de cabra
+- midnight moon
+Butter & Margarine:
+- butter
+- unsalted butter
+- salted butter
+- margarine
+Eggs:
+- eggs
+- organic eggs
+- brown eggs
+- large eggs
+Bread & Rolls:
+- bread
+- bagel
+- brioche
+- sourdough
+- roll
+- english muffin
+- pita
+- crescent
+- hamburger buns
+- half loaf
+- croccantini
+- boule
+- french baguette
+Pastries & Desserts:
+- croissant
+- biscuit
+- cookie
+- pastry
+- danish
+- muffin
+- tiramisu
+- cheesecake
+- gelato
+- ice cream bars
+- mini eclair
+- cannoli
+- biscotti
+Pasta & Noodles:
+- pasta
+- penne
+- spaghetti
+- macaroni
+- rigate
+- gigli
+- noodles
+- lasagna
+- farro
+- bulgur
+- kamut
+- paccheri
+- rigatoni
+- mafaldine
+- perciatelli
+- fusilli
+- shells
+Canned & Jarred:
+- tomato paste
+- diced tomatoes
+- fire roasted tomatoes
+- beans
+- lentils
+- pickles
+- olives
+- baba ghannouj
+- hummus
+- artichoke hearts
+- chili starter
+- sauerkraut
+- kimchi
+- fig spread
+- tangerine spread
+- coleslaw
+- marinated artichokes
+Grains & Rice:
+- rice
+- quinoa
+- barley
+- wild rice
+- basmati
+- oats
+- wheat
+- ancient grains
+Baking & Spices:
+- flour
+- yeast
+- sugar
+- salt
+- pepper
+- mustard
+- ketchup
+- spices
+- cumin
+- paprika
+- herbs
+- oregano
+- chocolate
+- cocoa
+- honey
+- syrup
+- maple syrup
+- soy sauce
+- wasabi
+- curry
+- cardamom
+- coriander
+- ginger
+- turmeric
+- balsamic vinegar
+- chimichurri
+- harissa
+- pickled sushi ginger
+- seaweed
+- parmesan crisps
+Nuts & Seeds:
+- nuts
+- almonds
+- hazelnuts
+- pine nuts
+- cashews
+- walnuts
+- pistachios
+- pumpkin seeds
+- chia seed
+- flaxseed
+- sesame
+Juice & Smoothie:
+- juice
+- smoothie
+- nectar
+- cider
+- italian soda
+- margarita mixer
+- bloody mary mixer
+Water & Sparkling:
+- water
+- sparkling
+- mineral water
+- carbonated water
+- club soda
+Tea & Coffee:
+- tea
+- coffee
+- matcha
+- herbal tea
+- green tea
+- black tea
+- espresso
+- cold brew
+Alcohol & Beer:
+- beer
+- wine
+- ale
+- ipa
+- lager
+- cider
+- cabernet sauvignon
+- kolsch
+- duvel
+- brut rose
+Frozen Desserts:
+- ice cream
+- gelato
+- pops
+- sorbet
+- frozen dessert
+- mini marshmallows
+Frozen Meals:
+- frozen
+- dumplings
+- roll
+- pizza
+- calzones
+Chips & Savory Snacks:
+- chips
+- crackers
+- popcorn
+- pretzel
+- veggie straws
+- parmesan crisps
+Chocolate & Candy:
+- chocolate
+- candy
+- dark chocolate
+- chocolate bar
+- peanut butter cup
+- gum
+- bubblegum
+Cookies & Bars:
+- cookie
+- bar
+- wafer
+- macaron
+- brownie
+- granola bar
+- biscotti
+Desserts:
+- tiramisu
+- cheesecake
+- gelato
+- pudding
+- mini eclair
+- cannoli
+Personal Care:
+- soap
+- hand cream
+- body wash
+- lotion
+- moisturizer
+- lip balm
+- massage oil
+- aromatherapy
+- cream
+- oil
+- sanitizer
+- bath bomb
+- shower tablets
+- foaming bath
+Health:
+- vitamin
+- multivitamin
+- cough drops
+- prenatal
+Cleaning:
+- cleaner
+- glass cleaner
+- disinfectant
+- baking soda
+Paper & Plastic:
+- paper towel
+- tissue
+- plate
+- flatware
+- container
+- bag fee
+- bottle deposit
+- plastic wrap
+- parchment paper
+Cookware:
+- pyrex
+- casserole
+- bakeware
+- loaf dish
+- pots & pans
+Firewood / Logs:
+- firewood
+- firelog
+- kindling
+Flowers & Plants:
+- tulip
+- mum
+- flower
+- bouquet
+- orchid
+- plant
+- money tree
+- bush
+- rose
+- fern
+- aster
+- sweet william
+- gerbera
+- queen fern
+Pet Food & Supplies:
+- pet
+- dog
+- cat
+- fish
+Other:
+- checkout bag charge
+- bag refund
+- key
+- magazine
+- game
+- toy
+- misc
+- deposit
